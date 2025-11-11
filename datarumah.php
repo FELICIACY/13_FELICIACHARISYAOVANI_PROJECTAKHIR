@@ -2,25 +2,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <title>Document</title>
 </head>
 <body>
-    <form action="prosesdata.php">
-        <table>
-            <tr>
-                <td>Tipe Rumah</td>
-                <td><input type="text" name="tipe"></td>
-            </tr>
-            <tr>
-                <td>Keterangan Rumah</td>
-                <td><input type="text" name="ket"></td>
-            </tr>
-            <tr>
-                <td></td>
-            </tr>
-        </table>
-    </form>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <fieldset>
+        <form method="POST" action="prosesdatarumah.php">
+            <table>
+                <tr>
+                    <td>Tipe Rumah</td>
+                    <td><input type="text" name="tiperumah"></td>
+                </tr>
+                <tr>
+                    <td>Keterangan Rumah</td>
+                    <td><input type="text" name="keterangan"></td>
+                </tr>
+                <tr>
+                    <td>Luas Bangunan</td>
+                    <td><input type="number" name="luasbangunan"></td>
+                </tr>
+                <tr>
+                    <td>Luas Tanah</td>
+                    <td><input type="number" name="luastanah"></td>
+                </tr>
+                <tr>
+                    <td>Keterangan Ruangan</td>
+                </tr>
+                <tr>
+                    <td>Kamar Tidur</td>
+                    <td><input type="number" name="kamartidur"></td>
+                </tr>
+                <tr>
+                    <td>Kamar Mandi</td>
+                    <td><input type="number" name="kamarmandi"></td>
+                </tr>
+                <tr>
+                    <td>Carport</td>
+                    <td><input type="mobil" name="parkirmobil"></td>
+                </tr>
+                <tr>
+                    <td>Keterangan Bangunan</td>
+                </tr>
+                <tr>
+                    <td>Lantai Utama</td>
+                    <td><input type="text" name="tipelantai"></td>
+                </tr>
+                <tr>
+                    <td>Daya Listrik</td>
+                    <td><input type="number" name="dayalistrik"></td>
+                </tr>
+                <tr>
+                    <td>Harga</td>
+                    <td><input type="number" name="harga"></td>
+                </tr>
+                <tr>
+                    <td>Fully Furnished</td>
+                    <td><input type="checkbox" name="fullyfurnished" value="true"></td>
+                </tr>
+                <tr>
+                    <td><input type="submit" value="Kirim"></td>
+                </tr>
+            </table>
+        </form>
+    </fieldset>
 </body>
 </html>
