@@ -1,0 +1,176 @@
+body {
+    height: 100vh;
+    width: 100vw;
+    overflow-x: clip;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --warm-navy: #1E3F66;
+    --soft-orange: #FCDE70;
+    --cream-bg: #FAF0E6;
+    --custom-stripe-color: #E8B86D;
+    --dark-green: #185519;
+}
+
+.navbar-nav .nav-link.active {
+    border-bottom: 2px solid #FCDE70;
+}
+
+.btn-primary {
+    background-color: #FCDE70 !important; 
+    border-color: #FCDE70 !important;
+    color: #1E3F66 !important;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background-color: #f7a549 !important;
+    border-color: #f7a549 !important;
+}
+
+.btn-success {
+    background-color: #185519 !important; 
+    border-color: #185519 !important;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-success:hover {
+    background-color: #0f330f !important;
+    border-color: #0f330f !important;
+}
+
+.form-control:focus {
+    border-color: #FCDE70;
+    box-shadow: 0 0 0 0.25rem rgba(255, 183, 102, 0.4); 
+}
+
+.nav-link:hover{
+    color: #FCDE70 !important;
+}
+
+.theadcolor th {
+  background-color: #E8B86D !important;
+  color: black;
+}
+
+.card:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    transition: all 0.3s ease-in-out;
+}
+
+.bgdatarumah {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('datarumah.jpg');
+    background-position: 50% 30%;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+}
+
+.mainbg {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('mainbg.jpg');
+    background-position: 50% 30%;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+}
+
+.bgedit {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('bgedit.jpg');
+    background-position: 50% 30%;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+}
+
+.bglogin {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('bglogin.jpg');
+    background-position: 50% 15%;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+}
+
+.bgregister {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('bgregister.jpg');
+    background-position: 50% 80%;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+}
+
+.landingbg {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('landingbg.jpg');
+    background-position: 50% 40%;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    background-attachment: fixed;
+}
+
+.landingbgnav {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('landingbg.jpg');
+    background-position: 50% 40%;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.bgaboutus {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('bgaboutus.jpg');
+    background-position: 50% 30%;
+    background-size: cover;
+    height: 100vh;
+    width: 100vw;
+    background-attachment: fixed;
+}
+
+.bgaboutusnav {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('bgaboutus.jpg');
+    background-position: 50% 30%;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.house1 {
+    background-image: url('house1.jpg');
+    background-position: 50% 30%;
+    background-size: cover;
+    height: 30vh;
+    width: 100%;
+}
+
+.house2 {
+    background-image: url('house2.jpg');
+    background-position: 50% 55%;
+    background-size: cover;
+    height: 30vh;
+    width: 100%;
+}
+
+.house3 {
+    background-image: url('house3.jpg');
+    background-position: 50% 70%;
+    background-size: cover;
+    height: 30vh;
+    width: 100%;
+}
+
+i {
+    font-size: 50px;
+}
+
+h3, .display-3, .display-5, .display-6, .navbar-brand {
+    font-family: Montserrat;
+    font-weight: 800;
+}
+
+.card-title, button {
+    font-family: Montserrat;
+    font-weight: 600;
+}
+
+.lead, .card-text, p {
+    font-family: Open Sans;
+}
