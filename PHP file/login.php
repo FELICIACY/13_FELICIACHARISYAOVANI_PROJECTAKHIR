@@ -33,6 +33,7 @@ if(isset($_POST['login'])){
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
 </head>
 <body>
 
@@ -66,7 +67,7 @@ if(isset($_POST['login'])){
     <div class="bglogin">
         <div class="container d-flex align-items-center min-vh-100">
             <div class="row justify-content-center w-100">
-                <div class="col-md-6 login-container">
+                <div class="col-md-6 login-container" data-aos="flip-left" data-aos-duration="1000">
 
                     <div class="card p-5 shadow-lg">
                         <h3 class="card-title text-center mb-5">Log In</h3>
@@ -110,5 +111,7 @@ if(isset($_POST['login'])){
     </div>
     
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>AOS.init({});</script>
 </body>
 </html>

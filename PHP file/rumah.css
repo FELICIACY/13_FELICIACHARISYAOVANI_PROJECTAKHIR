@@ -56,6 +56,26 @@ body {
   color: black;
 }
 
+.navbar {
+    z-index: 1030; 
+}
+
+.carousel-inner,
+.carousel-item {
+    height: 100%; 
+}
+
+.carousel-item {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(0.6); 
+}
+
+.hero-content {
+    z-index: 10;
+}
+
 .card:hover {
     box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
     transition: all 0.3s ease-in-out;
@@ -102,19 +122,50 @@ body {
 }
 
 .landingbg {
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('landingbg.jpg');
-    background-position: 50% 40%;
-    background-size: cover;
     height: 100vh;
     width: 100vw;
-    background-attachment: fixed;
+    overflow: hidden;
+}
+
+.foto1 {
+    background-image: url('landingbg.jpg');
+    background-position: 50% 45%;
+    background-size: cover;
+}
+
+.foto2 {
+    background-image: url('landingbg2.jpg');
+    background-position: 50% 50%;
+    background-size: cover;
+}
+
+.foto3 {
+    background-image: url('landingbg3.jpg');
+    background-position: 50% 70%;
+    background-size: cover;
 }
 
 .landingbgnav {
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('landingbg.jpg');
-    background-position: 50% 40%;
+    height: 70px;
+    z-index: 1029;
+}
+
+.nav1 {
+    background-image: url('landingbg.jpg'); 
+    background-position: 50% 15.2%;
     background-size: cover;
-    background-attachment: fixed;
+}
+
+.nav2 {
+    background-image: url('landingbg2.jpg'); 
+    background-position: 50% 16.8%;
+    background-size: cover;
+}
+
+.nav3 {
+    background-image: url('landingbg3.jpg'); 
+    background-position: 50% 20%;
+    background-size: cover;
 }
 
 .bgaboutus {

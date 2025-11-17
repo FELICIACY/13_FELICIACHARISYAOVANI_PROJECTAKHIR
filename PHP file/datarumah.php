@@ -21,7 +21,8 @@ $nama_lengkap_pengguna = $_SESSION['namalengkap'];
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-    </head>
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
 <body>
     
     <nav class="navbar navbar-expand-lg bg-transparent fixed-top" data-bs-theme="light">
@@ -57,8 +58,8 @@ $nama_lengkap_pengguna = $_SESSION['namalengkap'];
         <div class="container mb-5">
             <div class="row justify-content-center">
                 <div class="col-lg-8">
-                    <h3 class="mt-5 mb-4 text-white text-center">Input Data Properti Rumah</h3>
-                    <form method="POST" action="prosesdatarumah.php">
+                    <h3 class="mt-5 mb-4 text-white text-center" data-aos="zoom-out" data-aos-duration="1000">Input Data</h3>
+                    <form method="POST" action="prosesdatarumah.php" data-aos="zoom-fade-up" data-aos-duration="1000" data-aos-delay="200">
                         <div class="card p-5 shadow">
                             
                             <h5 class="card-title mb-3 border-bottom pb-2">Keterangan Umum</h5>
@@ -159,5 +160,7 @@ $nama_lengkap_pengguna = $_SESSION['namalengkap'];
     </div>
     
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"  crossorigin="anonymous"></script>
-    </body>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>AOS.init({});</script>    
+</body>
 </html>
